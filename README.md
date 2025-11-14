@@ -20,8 +20,8 @@ Join me on this exciting journey where electronics, programming, and sports merg
 [![Harlok's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=EstebanCarrilloG&theme=prussian&layout=compact&langs_count=12&custom_title=Most%20used%20languages&hide=groff,prisma,tsconfig,bash,todotxt,git%20config,other,ini,text,git)](https://github.com/anuraghazra/github-readme-stats)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Estebancarrillog&show_icons=true&theme=prussian)
-![](https://github-readme-streak-stats.herokuapp.com/?user=Estebancarrillog&hide_border=false&theme=prussian)
+![](https://github-readme-stats.vercel.app/api?username=EstebanCarrilloG&show_icons=true&theme=prussian)
+![](https://github-readme-streak-stats.herokuapp.com/?user=EstebanCarrilloG&hide_border=false&theme=prussian)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Estebancarrillog&limit=5&theme=prussian&combine_all_yearly_contributions=true)
